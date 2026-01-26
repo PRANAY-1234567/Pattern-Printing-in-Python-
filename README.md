@@ -77,7 +77,6 @@ for i in range(rows):
 Understand nested loop execution
 
 Learn how patterns are built row by row
-
 Improve logical thinking (useful for interviews)
 
 🚀 How to Run
