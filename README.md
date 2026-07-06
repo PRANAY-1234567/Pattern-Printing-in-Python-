@@ -3,6 +3,7 @@ Pattern Printing in Python 🐍
 This repository contains basic Python pattern programs that help beginners understand nested loops, logic building, and output formatting.
 
 📌 Program 1: Number Triangle Pattern
+
 🔢 Description
 
 This program prints a number triangle pattern where:
